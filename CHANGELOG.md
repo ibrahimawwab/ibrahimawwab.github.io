@@ -30,6 +30,8 @@ Draft work prepared for Pull Request #7. No merge or intentional production publ
 
 - Added a monthly reporting template with explicit source and evidence fields; unavailable Search Console metrics remain blank until access is connected.
 
+- Removed date of birth, exact birthplace, age, height, weight, eye/hair/beard colour, complexion and the associated personal-data table from the public biography; retained professional information and a concise privacy note.
+
 ### Pending owner decisions
 
 - Review personal biographical details currently published on the biography page.
