@@ -4,7 +4,7 @@ Static, accessible portfolio site hosted at [ibrahimawwab.github.io](https://ibr
 
 ## Identity and focus
 
-Ibrahim Awwab — Independent Researcher. Professional interests include clinical microbiology, antimicrobial resistance, molecular diagnostics, healthcare cybersecurity, digital forensics, medical education and responsibly developed software. The public-facing site includes the degrees personally supplied by Ibrahim Awwab (PhD in Microbiology and MSc in Clinical Microbiology from Queen Mary University of London), without invented attendance dates or affiliations.
+Ibrahim Awwab — Medical Microbiologist and Cybersecurity Expert. Supporting professional activities include independent research, authorship, medical education and scientific communication. Professional interests include clinical microbiology, antimicrobial resistance, molecular diagnostics, healthcare cybersecurity, digital forensics and responsibly developed software. The public-facing site lists academic qualifications supplied by the owner; this repository does not independently certify degree awards or institutional affiliations.
 
 ## Site structure
 
