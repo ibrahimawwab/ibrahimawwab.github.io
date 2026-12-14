@@ -4,7 +4,7 @@ Static, accessible portfolio site hosted at [ibrahimawwab.github.io](https://ibr
 
 ## Identity and focus
 
-Ibrahim Awwab — Independent Researcher. Professional interests include clinical microbiology, antimicrobial resistance, molecular diagnostics, healthcare cybersecurity, digital forensics, medical education and responsibly developed software. The public-facing site includes the degrees personally supplied by Ibrahim Awwab (PhD in Microbiology and MSc in Clinical Microbiology from Queen Mary University of London), without invented attendance dates or affiliations.
+Ibrahim Awwab — Medical Microbiologist and Cybersecurity Expert. Supporting professional activities include independent research, authorship, medical education and scientific communication. Professional interests include clinical microbiology, antimicrobial resistance, molecular diagnostics, healthcare cybersecurity, digital forensics and responsibly developed software. The public-facing site lists academic qualifications supplied by the owner; this repository does not independently certify degree awards or institutional affiliations.
 
 ## Site structure
 
@@ -12,6 +12,11 @@ Ibrahim Awwab — Independent Researcher. Professional interests include clinica
 - `favicon.svg` — brand monogram
 - `robots.txt` and `sitemap.xml` — crawl hints
 - `SECURITY.md` — existing repository disclosure policy (preserved)
+- `BRAND_GUIDELINES.md` — naming, visual identity and attribution standards
+- `CHANGELOG.md` — dated project changes
+- `scripts/validate_site.py` — dependency-free site validation
+- `reports/monthly-report-template.md` — evidence-based monthly performance and identity report template
+- `.github/workflows/validate-site.yml` — automated GitHub Actions checks
 
 ## Professional links
 
@@ -30,6 +35,6 @@ Ibrahim Awwab — Independent Researcher. Professional interests include clinica
 
 ## Accuracy and privacy
 
-The site does not publish private contact details, birth date, personal documents, invented cybersecurity degrees, unverified awards or project success claims. RealityCheck is described as an early-stage project. The avatar is served from the public GitHub profile and may be replaced with an approved portrait supplied by the site owner.
+The public biography currently contains personal biographical details supplied or confirmed by the site owner; review their ongoing necessity and authorization before expanding or reusing them. The site does not publish private contact details or personal documents. It does not claim invented degrees, unverified awards or project success. RealityCheck is described as an early-stage project. The avatar is served from the public GitHub profile and may be replaced with an approved portrait supplied by the site owner.
 
 No blanket license is asserted for site content. Existing repository security policy remains in force.
