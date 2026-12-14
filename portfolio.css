@@ -152,3 +152,14 @@ h2{font-size:clamp(1.7rem,3vw,2.5rem)}
 @media(max-width:900px){.front-grid{grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:26px;padding-block:55px}.front-rail{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:22px}.rail-follow{margin-top:0}.front-headlines{padding-left:22px}.research-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.profile-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){.shell{width:min(var(--shell),calc(100% - 34px))}.utility-bar{justify-content:center;padding:10px 16px;gap:8px 14px}.masthead-inner{padding-block:28px 30px}.masthead-inner p{font-size:.7rem}.section-nav .shell{gap:19px}.section-nav a{padding-block:14px}.front-grid{grid-template-columns:minmax(0,1fr);padding-block:42px 50px;gap:35px}.front-lead h1{font-size:clamp(2.65rem,12vw,4rem)}.portrait{width:min(82%,340px);margin-top:25px}.front-headlines{padding:0;border:0}.front-rail{grid-column:auto;display:block}.rail-follow{margin-top:22px}.work-band .section{padding-top:44px}.section{padding-block:26px 45px}.work-layout,.bio{grid-template-columns:minmax(0,1fr);gap:18px}#books .work-list{grid-template-columns:minmax(0,1fr)}#books .work-list article{min-height:0}.research-grid{grid-template-columns:minmax(0,1fr)}.bio.section,.bio{padding-block:48px}.credentials{padding:23px}.profile-grid{grid-template-columns:minmax(0,1fr)}.footer .shell{align-items:flex-start;flex-direction:column;padding-block:23px}.section-heading{align-items:flex-start}.feature-copy{padding-inline:20px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+
+/* Connect profile brand icons */
+.profile-grid a{grid-template-columns:42px minmax(0,1fr) auto;align-items:center;column-gap:13px}
+.profile-grid .profile-icon{grid-column:1;grid-row:1;display:grid;place-items:center;width:38px;height:38px;border:1px solid var(--line);border-radius:11px;background:#f7f9fc}
+.profile-grid .profile-icon img{display:block;width:21px;height:21px;object-fit:contain}
+.profile-grid .profile-copy{grid-column:2;grid-row:1;display:grid;min-width:0;gap:3px}
+.profile-grid .profile-copy strong{font:700 .92rem var(--display)}
+.profile-grid .profile-copy small{grid-column:1;color:var(--muted);font-size:.76rem;overflow-wrap:anywhere}
+.profile-grid .profile-arrow{grid-column:3;grid-row:1;align-self:center;color:var(--accent);font-size:1rem}
+@media(max-width:620px){.profile-grid a{grid-template-columns:42px minmax(0,1fr) auto}}
