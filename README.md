@@ -30,6 +30,6 @@ Ibrahim Awwab — Independent Researcher. Professional interests include clinica
 
 ## Accuracy and privacy
 
-The site does not publish private contact details, birth date, personal documents, invented cybersecurity degrees, unverified awards or project success claims. RealityCheck is described as an early-stage project. The avatar is served from the public GitHub profile and may be replaced with an approved portrait supplied by the site owner.
+The public biography currently contains personal biographical details supplied or confirmed by the site owner; review their ongoing necessity and authorization before expanding or reusing them. The site does not publish private contact details or personal documents. It does not claim invented degrees, unverified awards or project success. RealityCheck is described as an early-stage project. The avatar is served from the public GitHub profile and may be replaced with an approved portrait supplied by the site owner.
 
 No blanket license is asserted for site content. Existing repository security policy remains in force.
