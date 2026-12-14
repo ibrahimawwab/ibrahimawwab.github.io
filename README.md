@@ -15,6 +15,7 @@ Ibrahim Awwab — Medical Microbiologist and Cybersecurity Expert. Supporting pr
 - `BRAND_GUIDELINES.md` — naming, visual identity and attribution standards
 - `CHANGELOG.md` — dated project changes
 - `scripts/validate_site.py` — dependency-free site validation
+- `reports/monthly-report-template.md` — evidence-based monthly performance and identity report template
 - `.github/workflows/validate-site.yml` — automated GitHub Actions checks
 
 ## Professional links
