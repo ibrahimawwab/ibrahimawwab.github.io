@@ -28,6 +28,8 @@ Draft work prepared for Pull Request #7. No merge or intentional production publ
 - Added a GitHub Actions workflow for metadata, JSON-LD, canonical URLs, image alt text, internal references, sitemap, RSS, and robots.txt checks.
 - The latest validation run passed.
 
+- Added a monthly reporting template with explicit source and evidence fields; unavailable Search Console metrics remain blank until access is connected.
+
 ### Pending owner decisions
 
 - Review personal biographical details currently published on the biography page.
