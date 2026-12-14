@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#0b2341"/><path d="M12 47L25 17H31L44 47M17 35H39" fill="none" stroke="#b6e4fa" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 18V47" stroke="#b6e4fa" stroke-width="4" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ibrahim Awwab monogram">
+  <rect width="64" height="64" rx="14" fill="#191919"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" letter-spacing="-2" fill="#ffffff">IA</text>
+  <path d="M13 51H51" stroke="#b5122b" stroke-width="4" stroke-linecap="round"/>
+</svg>
