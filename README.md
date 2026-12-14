@@ -12,6 +12,10 @@ Ibrahim Awwab — Medical Microbiologist and Cybersecurity Expert. Supporting pr
 - `favicon.svg` — brand monogram
 - `robots.txt` and `sitemap.xml` — crawl hints
 - `SECURITY.md` — existing repository disclosure policy (preserved)
+- `BRAND_GUIDELINES.md` — naming, visual identity and attribution standards
+- `CHANGELOG.md` — dated project changes
+- `scripts/validate_site.py` — dependency-free site validation
+- `.github/workflows/validate-site.yml` — automated GitHub Actions checks
 
 ## Professional links
 
