@@ -1,1 +1,4 @@
-User-agent: *\nAllow: /\nSitemap: https://ibrahim-awwab-official.pages.dev/sitemap.xml\n
+User-agent: *
+Allow: /
+
+Sitemap: https://ibrahim-awwab-official.pages.dev/sitemap.xml
