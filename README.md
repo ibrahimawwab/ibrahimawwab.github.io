@@ -2,6 +2,8 @@
 
 Static, accessible portfolio site hosted at [ibrahimawwab.github.io](https://ibrahimawwab.github.io/).
 
+Official companion website: [Ibrahim Awwab on Wix](https://headless-ysmtoxtllnl-ibrahimawwab-140c.wix-site-host.com/).
+
 ## Identity and focus
 
 Ibrahim Awwab — Medical Microbiologist and Cybersecurity Expert. Supporting professional activities include independent research, authorship, medical education and scientific communication. Professional interests include clinical microbiology, antimicrobial resistance, molecular diagnostics, healthcare cybersecurity, digital forensics and responsibly developed software. The public-facing site lists academic qualifications supplied by the owner; this repository does not independently certify degree awards or institutional affiliations.
@@ -32,6 +34,7 @@ Ibrahim Awwab — Medical Microbiologist and Cybersecurity Expert. Supporting pr
 - [About.me](https://about.me/ibrahimawwab)
 - [Academia.edu](https://qmul.academia.edu/DrMuhammadIbrahimAwwab)
 - [EverybodyWiki biography](https://en.everybodywiki.com/Ibrahim_Awwab) — external, community-edited page, not Wikipedia
+- [Official Wix website](https://headless-ysmtoxtllnl-ibrahimawwab-140c.wix-site-host.com/) — companion professional website
 
 ## Accuracy and privacy
 
